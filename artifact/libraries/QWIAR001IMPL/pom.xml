@@ -51,6 +51,16 @@
 			<artifactId>elara-utility-jdbc-connector</artifactId>
 			<version>${apx.jdbc.version}</version>
 		</dependency>
+		<dependency>
+			<groupId>com.bbva.elara</groupId>
+			<artifactId>elara-utility-api-connector</artifactId>
+			<version>${apx.api.connector.version}</version>
+		</dependency>
+		<dependency>
+			<groupId>com.bbva.elara</groupId>
+			<artifactId>elara-utility-interbackend</artifactId>
+			<version>${apx.interbackend.version}</version>
+		</dependency>
 	</dependencies>
 	<build>
 		<finalName>${project.artifactId}</finalName>
@@ -62,17 +72,20 @@
 				<configuration>
 					<instructions>
 						<Bundle-SymbolicName>${project.artifactId}-${project.version}</Bundle-SymbolicName>
-						<Bundle-Category>library-jdbc</Bundle-Category>
+						<Bundle-Category>library-intapiconnector-intback-jdbc</Bundle-Category>
 						<Export-Package>
 							!*;version="${osgi.version.manifest}"
 						</Export-Package>
 						<Import-Package>
 							com.bbva.elara.aspect;version="${osgi.version.manifest}",
+							javax.xml.transform;version="${osgi.version.manifest}",
 							org.aopalliance.aop;version="${osgi.version.manifest}",
 							org.osgi.framework;version="${osgi.version.manifest}",
 							org.springframework.aop;version="${osgi.version.manifest}",
 							org.springframework.aop.framework;version="${osgi.version.manifest}",
 							org.springframework.core;version="${osgi.version.manifest}",
+							org.springframework.http;version="${osgi.version.manifest}",
+							org.springframework.web.client;version="${osgi.version.manifest}",
 							spring;version="${osgi.version.manifest}",
 							*;version="${osgi.version.manifest}"
 						</Import-Package>

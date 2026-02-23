@@ -2,6 +2,8 @@ package com.bbva.qwia.lib.r001.impl;
 
 import com.bbva.elara.configuration.manager.application.ApplicationConfigurationService;
 import com.bbva.elara.library.AbstractLibrary;
+import com.bbva.elara.utility.api.connector.APIConnector;
+import com.bbva.elara.utility.interbackend.InterBackendConnectionUtils;
 import com.bbva.elara.utility.jdbc.JdbcUtils;
 import com.bbva.qwia.lib.r001.QWIAR001;
 import com.bbva.qwia.lib.r002.QWIAR002;
@@ -14,6 +16,10 @@ public abstract class QWIAR001Abstract extends AbstractLibrary implements QWIAR0
 	protected ApplicationConfigurationService applicationConfigurationService;
 
 	protected JdbcUtils jdbcUtils;
+
+	protected APIConnector internalApiConnector;
+
+	protected InterBackendConnectionUtils interBackendConnectionUtils;
 
 	protected QWIAR002 qwiaR002;
 
@@ -30,6 +36,20 @@ public abstract class QWIAR001Abstract extends AbstractLibrary implements QWIAR0
 	*/
 	public void setJdbcUtils(JdbcUtils jdbcUtils) {
 		this.jdbcUtils = jdbcUtils;
+	}
+
+	/**
+	* @param internalApiConnector the this.internalApiConnector to set
+	*/
+	public void setInternalApiConnector(APIConnector internalApiConnector) {
+		this.internalApiConnector = internalApiConnector;
+	}
+
+	/**
+	* @param interBackendConnectionUtils the this.interBackendConnectionUtils to set
+	*/
+	public void setInterBackendConnectionUtils(InterBackendConnectionUtils interBackendConnectionUtils) {
+		this.interBackendConnectionUtils = interBackendConnectionUtils;
 	}
 
 	/**

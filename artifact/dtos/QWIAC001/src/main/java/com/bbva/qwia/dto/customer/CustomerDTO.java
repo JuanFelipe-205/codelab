@@ -11,8 +11,8 @@ public class CustomerDTO implements Serializable  {
 	private String customerId;
 	private String firstName;
 	private String lastName;
-	private Date birthDay;
-	private String documentTye;
+	private Date birthDate;
+	private String documentType;
 	private String documentNumber;
 	private String nationality;
 	private String phoneNumber;

@@ -6,16 +6,16 @@ import java.util.List;
 
 public interface QWIAR001 {
 
-	CustomerDTO executeInsert(CustomerDTO customerDTO, String userCode, String branch);
+	CustomerDTO executeInsert(CustomerDTO customerDTO, String userCode, String entity);
 
-	CustomerDTO executeUpdate(CustomerDTO customerDTO, String userCode, String branch);
+	CustomerDTO executeUpdate(CustomerDTO customerDTO, String userCode, String entity);
 
 	void executeDelete(String customerId);
 
-	List<CustomerDTO> executeFinById(String customerId);
+	List<CustomerDTO> executeFindById(String customerId);
 
-	List<CustomerDTO> executeFinByDocument(String documentType, String documentNumber);
+	List<CustomerDTO> executeFindByDocument(String documentType, String documentNumber);
 
-	List<CustomerDTO> executeFinByAll();
+	List<CustomerDTO> executeFindAll();
 
 }
