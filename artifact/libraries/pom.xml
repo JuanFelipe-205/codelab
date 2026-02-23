@@ -12,5 +12,10 @@
 	<version>0.0.0</version>
 	<packaging>pom</packaging>
 	<name>LIBRARIES-codelab</name>
-	<modules/>
+	<modules>
+		<module>QWIAR001</module>
+		<module>QWIAR001IMPL</module>
+		<module>QWIAR002</module>
+		<module>QWIAR002IMPL</module>
+	</modules>
 </project>
